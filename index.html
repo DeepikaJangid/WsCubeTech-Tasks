@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Solar System</title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100%;
+            background-image: url(https://images.pexels.com/photos/2150/sky-space-dark-galaxy.jpg?_gl=1*11tn1pg*_ga*MTk1NjIwMzI5Ni4xNzUyNzQ1MDI2*_ga_8JE65Q40S6*czE3NTI3NDUwMjYkbzEkZzEkdDE3NTI3NDUwOTQkajUzJGwwJGgw);
+            /* background-image: url(https://images.pexels.com/photos/998641/pexels-photo-998641.jpeg?_gl=1*y1o7n7*_ga*MTk1NjIwMzI5Ni4xNzUyNzQ1MDI2*_ga_8JE65Q40S6*czE3NTI3NDUwMjYkbzEkZzEkdDE3NTI3NDczMzQkajYwJGwwJGgw); */
+            background-size: cover;
+        }
+
+        .main {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+
+        .sun {
+            height: 90px;
+            width: 90px;
+            border-radius: 50%;
+            position: absolute;
+            box-shadow: 2px 0px 14px 5px #FC9601;
+        }
+
+        .sun img {
+            height: 100%;
+            width: 100%;
+            border-radius: 50%;
+            animation: planet 73500ms infinite linear;
+        }
+
+        .mercury {
+            height: 130px;
+            width: 130px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            animation: planet 720ms infinite linear;
+        }
+
+        .mercury img {
+            height: 20px;
+            width: 20px;
+            position: absolute;
+            top: 11px;
+            left: 2px;
+            border-radius: 50%;
+            box-shadow: 1px 0px 10px 2px #8c7853;
+        }
+
+        @keyframes planet {
+            0% {
+                transform: rotate(0);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .venus {
+            height: 180px;
+            width: 180px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            animation: planet 1860ms infinite linear;
+        }
+
+        .venus img {
+            height: 20px;
+            width: 20px;
+            position: absolute;
+            top: 23px;
+            left: 7px;
+            border-radius: 50%;
+            box-shadow: 2px 0px 10px 2px #ffc649;
+        }
+
+        .earth {
+            height: 250px;
+            width: 250px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            animation: planet 3000ms infinite linear;
+        }
+
+        .earth img {
+            height: 20px;
+            width: 20px;
+            position: absolute;
+            top: 30px;
+            left: 19px;
+            border-radius: 50%;
+            box-shadow: 1px 1px 10px 2px #6b93d6;
+
+        }
+
+        .moon {
+            height: 20px;
+            width: 20px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            top: 30px;
+            left: 19px;
+            animation: planet 225ms infinite linear;
+        }
+
+        .moon img {
+            height: 10px;
+            width: 10px;
+            position: absolute;
+            top: -8px;
+            left: -10px;
+            border-radius: 50%;
+            box-shadow: 1px 0px 10px 2px whitesmoke;
+        }
+
+        .mars {
+            height: 340px;
+            width: 340px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            animation: planet 5640ms infinite linear;
+        }
+
+        .mars img {
+            height: 15px;
+            width: 15px;
+            position: absolute;
+            top: 50px;
+            left: 27px;
+            border-radius: 50%;
+            box-shadow: 1px 0px 10px 2px #cd5c5c;
+        }
+
+        .jupiter {
+            height: 450px;
+            width: 450px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            animation: planet 33580ms infinite linear;
+        }
+
+        .jupiter img {
+            height: 35px;
+            width: 35px;
+            position: absolute;
+            top: 47px;
+            left: 45px;
+            border-radius: 50%;
+            box-shadow: 1px 0px 10px 2px #d8ca9d;
+        }
+
+        .saturn {
+            height: 550px;
+            width: 550px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            animation: planet 88350ms infinite linear;
+        }
+
+        .saturn img {
+            height: 40px;
+            width: 40px;
+            position: absolute;
+            top: 60px;
+            left: 55px;
+            border-radius: 50%;
+            box-shadow: 2px 0px 10px 2px #fad5a5;
+        }
+
+        .ring1 {
+            height: 48px;
+            width: 49px;
+            border: solid 3px #fad5a57b;
+            border-radius: 50%;
+            position: absolute;
+            top: 56px;
+            left: 50.5px;
+            animation: planet 74ms infinite linear;
+            box-shadow: 2px 0px 10px 2px #fad5a5;
+        }
+
+        .ring2 {
+            height: 64px;
+            width: 65px;
+            border: solid 1px #fad5a57b;
+            box-shadow: 2px 0px 10px 2px #fad5a5;
+            border-radius: 50%;
+            position: absolute;
+            top: 48px;
+            left: 42.5px;
+            animation: planet 74ms infinite linear;
+        }
+
+        .uranus {
+            height: 650px;
+            width: 650px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            animation: planet 252060ms infinite linear;
+        }
+
+        .uranus img {
+            height: 17px;
+            width: 17px;
+            position: absolute;
+            top: 89px;
+            left: 80px;
+            border-radius: 50%;
+            box-shadow: 2px 0px 10px 2px #4fd0e3;
+        }
+
+        .neptune {
+            height: 770px;
+            width: 770px;
+            border: solid 2px rgba(156, 150, 149, 0.2);
+            border-radius: 50%;
+            position: absolute;
+            animation: planet 494400ms infinite linear;
+        }
+
+        .neptune img {
+            height: 15px;
+            width: 15px;
+            position: absolute;
+            top: 105px;
+            left: 103px;
+            border-radius: 50%;
+            box-shadow: 2px 0px 10px 2px #4b70dd;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="sun">
+            <img src="./sun copy.jpeg" alt="">
+        </div>
+        <div class="mercury">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Mercury_in_color_-_Prockter07-edit1.jpg/220px-Mercury_in_color_-_Prockter07-edit1.jpg"
+                alt="">
+        </div>
+        <div class="venus">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Venus-real_color.jpg/220px-Venus-real_color.jpg"
+                alt="">
+        </div>
+        <div class="earth"><img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/220px-The_Earth_seen_from_Apollo_17.jpg"
+                alt="">
+            <div class="moon">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/220px-FullMoon2010.jpg"
+                    alt="">
+            </div>
+        </div>
+        <div class="mars">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/220px-OSIRIS_Mars_true_color.jpg"
+                alt="">
+        </div>
+        <div class="jupiter">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Jupiter_detail_voyager2.jpg" alt="">
+        </div>
+        <div class="saturn">
+            <img src="PIA17474~large cropped.jpeg" alt="">
+            <div class="ring1"></div>
+            <div class="ring2"></div>
+        </div>
+        <div class="uranus">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Uranus2.jpg/220px-Uranus2.jpg" alt="">
+        </div>
+        <div class="neptune">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Neptune_-_Voyager_2_%2829347980845%29_flatten_crop.jpg/220px-Neptune_-_Voyager_2_%2829347980845%29_flatten_crop.jpg"
+                alt="">
+        </div>
+    </div>
+</body>
+
+</html>
